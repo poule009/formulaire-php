@@ -1,0 +1,78 @@
+*,
+::before,
+::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: rgb(139, 78, 197);
+    display: grid;
+    place-items: center;
+    padding: 0 1rem;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    background: rgba(255, 255, 255, 8);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+.container h1 {
+    text-align: center;
+    font-size: clamp(30px, 5vw, 50px);
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    font-weight: 900;
+    letter-spacing: 2px;
+
+}
+
+form {
+    width: 100%;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid midnightblue;
+    height: 50px;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    background: none;
+    color: #333;
+    font-size: 16px;
+}
+
+form input:focus,
+form textarea:focus {
+    border-bottom: 1px solid crimson;
+}
+
+form textarea {
+    height: 150px;
+    resize: none;
+}
+
+form button[type="submit"] {
+    cursor: pointer;
+    border-bottom: none;
+    background: crimson;
+    color: #f1f1f1;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: background.2s ease-in-out;
+}
+form input[type="submit"]:hover {
+background: midnightblue;
+}
